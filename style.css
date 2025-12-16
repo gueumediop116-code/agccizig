@@ -1,0 +1,13 @@
+
+body{
+    background-color: rgb(143, 215, 215);
+}
+table{
+    text-align: center;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: azure;
+    font-size: 25px;
+}
